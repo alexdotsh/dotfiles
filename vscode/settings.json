@@ -69,5 +69,6 @@
     },
     "workbench.activityBar.location": "top",
     "window.commandCenter": false,
-    "workbench.browser.searchEngine": "google"
+    "workbench.browser.searchEngine": "google",
+    "git.confirmSync": false
 }
