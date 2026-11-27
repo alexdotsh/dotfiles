@@ -50,6 +50,12 @@ if command -v kubectl >/dev/null; then
 	fi
 	alias kg='kubectl get'
 	alias kd='kubectl describe'
+	if command -v kubectx >/dev/null; then
+		alias kx='kubectx'
+	fi
+	if command -v kubens >/dev/null; then
+		alias ks='kubens'
+	fi
 fi
 
 if command -v gdircolors >/dev/null && [[ -r "$HOME/.dir_colors/dircolors.256dark" ]]; then
@@ -87,3 +93,5 @@ if command -v python3 >/dev/null; then
 		alias pip="pip3"
 	fi
 fi
+
+setopt AUTO_PUSHD PUSHD_IGNORE_DUPS
