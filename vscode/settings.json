@@ -61,13 +61,13 @@
         "file://${userHome}/.config/vscode-sidebar.css"
     ],
     "window.zoomLevel": 1,
-    "workbench.activityBar.location": "hidden",
     "chat.disableAIFeatures": true,
     "terminal.integrated.initialHint": false,
-    "workbench.layoutControl.enabled": false,
-    "window.commandCenter": false,
-    "workbench.browser.showInTitleBar": false,
+    "workbench.browser.showInTitleBar": true,
     "vs-kubernetes": {
         "vs-kubernetes.crd-code-completion": "disabled"
-    }
+    },
+    "workbench.activityBar.location": "top",
+    "window.commandCenter": false,
+    "workbench.browser.searchEngine": "google"
 }
