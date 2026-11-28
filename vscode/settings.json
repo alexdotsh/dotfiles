@@ -68,7 +68,14 @@
         "vs-kubernetes.crd-code-completion": "disabled"
     },
     "workbench.activityBar.location": "top",
-    "window.commandCenter": false,
     "workbench.browser.searchEngine": "google",
-    "git.confirmSync": false
+    "git.confirmSync": false,
+    "vscode-kubernetes.log-viewer.follow": false,
+    "vscode-kubernetes.log-viewer.timestamp": false,
+    "vscode-kubernetes.log-viewer.since": -1,
+    "vscode-kubernetes.log-viewer.tail": -1,
+    "vscode-kubernetes.log-viewer.destination": "Webview",
+    "vscode-kubernetes.log-viewer.wrap": false,
+    "workbench.layoutControl.enabled": false,
+    "window.commandCenter": false
 }

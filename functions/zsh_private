@@ -95,3 +95,8 @@ if command -v python3 >/dev/null; then
 fi
 
 setopt AUTO_PUSHD PUSHD_IGNORE_DUPS
+
+export CODEX_HOME="${HOME}/AgentState/codex"
+export CLAUDE_CONFIG_DIR="${HOME}/AgentState/claude"
+
+mkdir -p "${CODEX_HOME}" "${CLAUDE_CONFIG_DIR}"

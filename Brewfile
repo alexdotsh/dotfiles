@@ -45,6 +45,7 @@ brew 'yq'
 brew 'zsh'
 brew 'zsh-syntax-highlighting'
 
+cask 'antigravity-cli'
 cask '1password'
 cask 'bitwarden'
 cask 'chatgpt'
