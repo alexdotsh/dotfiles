@@ -63,6 +63,7 @@
     "window.zoomLevel": 1,
     "chat.disableAIFeatures": true,
     "terminal.integrated.initialHint": false,
+    "terminal.integrated.macOptionClickForcesSelection": true,
     "workbench.browser.showInTitleBar": true,
     "vs-kubernetes": {
         "vs-kubernetes.crd-code-completion": "disabled"
