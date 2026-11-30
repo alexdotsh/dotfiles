@@ -1,12 +1,6 @@
 [
     {
         "key": "cmd+m",
-        "command": "workbench.action.toggleMaximizedPanel",
-        "when": "!terminalFocus"
-    },
-    {
-        "key": "cmd+m",
-        "command": "workbench.action.terminal.toggleTerminal",
-        "when": "terminalFocus"
+        "command": "workbench.action.terminal.toggleTerminal"
     }
 ]

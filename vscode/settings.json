@@ -69,6 +69,7 @@
     },
     "workbench.activityBar.location": "top",
     "workbench.browser.searchEngine": "google",
+    "workbench.panel.opensMaximized": "always",
     "git.confirmSync": false,
     "vscode-kubernetes.log-viewer.follow": false,
     "vscode-kubernetes.log-viewer.timestamp": false,
