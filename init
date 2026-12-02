@@ -31,4 +31,4 @@ pushd "${DOTFILES_DIR}"
 ./bootstrap
 popd
 
-rm -rf "${HOME}/init"
+rm -rf "${HOME}/tmp/init"

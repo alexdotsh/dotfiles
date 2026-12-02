@@ -13,6 +13,6 @@ xcode-select --install
 ```
 
 ```bash
-curl https://raw.githubusercontent.com/alexmirkhaydarov/dotfiles/main/init --output "${HOME}/init" && \
-chmod +x "${HOME}/init" && "${HOME}/init"
+curl https://raw.githubusercontent.com/alexmirkhaydarov/dotfiles/main/init --output "${HOME}/tmp/init" && \
+chmod +x "${HOME}/tmp/init" && "${HOME}/tmp/init"
 ```
