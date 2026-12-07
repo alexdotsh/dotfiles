@@ -79,5 +79,7 @@
     "vscode-kubernetes.log-viewer.destination": "Webview",
     "vscode-kubernetes.log-viewer.wrap": false,
     "workbench.layoutControl.enabled": false,
-    "window.commandCenter": false
+    "window.commandCenter": false,
+    "terminal.integrated.tabs.location": "left",
+    "terminal.integrated.tabs.enabled": false
 }

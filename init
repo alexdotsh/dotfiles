@@ -32,3 +32,7 @@ pushd "${DOTFILES_DIR}"
 popd
 
 rm -rf "${HOME}/tmp/init"
+
+sudo cp /etc/pam.d/sudo_local.template /etc/pam.d/sudo_local
+
+sudo sed -i '' 's/^#auth/auth/' /etc/pam.d/sudo_local
