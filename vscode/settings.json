@@ -81,5 +81,7 @@
     "workbench.layoutControl.enabled": false,
     "window.commandCenter": false,
     "terminal.integrated.tabs.location": "left",
-    "terminal.integrated.tabs.enabled": false
+    "terminal.integrated.tabs.enabled": false,
+    "diffEditor.renderSideBySide": false,
+    "diffEditor.hideUnchangedRegions.enabled": true
 }
