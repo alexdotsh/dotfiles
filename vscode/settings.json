@@ -83,5 +83,7 @@
     "terminal.integrated.tabs.location": "left",
     "terminal.integrated.tabs.enabled": false,
     "diffEditor.renderSideBySide": false,
-    "diffEditor.hideUnchangedRegions.enabled": true
+    "diffEditor.hideUnchangedRegions.enabled": true,
+    "scm.alwaysShowRepositories": true,
+    "scm.repositories.selectionMode": "single"
 }

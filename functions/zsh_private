@@ -27,7 +27,7 @@ SAVEHIST=100000
 setopt SHARE_HISTORY
 setopt HIST_IGNORE_ALL_DUPS
 
-command -v bat >/dev/null && alias cat='bat --pager=never'
+command -v bat >/dev/null && alias cat='bat --paging=never'
 command -v bat >/dev/null && alias less='bat'
 command -v gls >/dev/null && alias ls='gls -la --color=auto --group-directories-first'
 command -v grep >/dev/null && alias grep='grep --color=auto'
