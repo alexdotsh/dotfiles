@@ -4,7 +4,6 @@ brew 'tmux'
 brew 'zsh'
 brew 'zsh-syntax-highlighting'
 cask 'font-fira-code'
-cask 'iterm2'
 
 # Command-line utilities
 brew 'coreutils'
@@ -53,7 +52,6 @@ brew 'wget'
 
 # Passwords, encryption and certificates
 brew 'bitwarden-cli'
-brew 'certbot'
 brew 'openssl'
 brew 'pass'
 brew 'pwgen'
@@ -75,14 +73,11 @@ cask 'docker-desktop'
 vscode 'ms-kubernetes-tools.vscode-kubernetes-tools'
 
 # AI tools
+brew 'llama.cpp'
 brew 'ollama'
 cask 'antigravity-cli'
-cask 'chatgpt'
-cask 'claude'
 cask 'claude-code'
 cask 'codex'
-cask 'google-gemini'
-cask 'lm-studio-bionic'
 
 # Browser and calculator
 cask 'firefox@developer-edition', language: 'en-GB'
