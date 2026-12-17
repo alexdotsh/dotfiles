@@ -22,6 +22,6 @@
 	editor = vim
 	pager = less
 [push]
-	default = matching
+	default = simple
 [init]
 	defaultBranch = main
