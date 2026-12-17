@@ -73,6 +73,7 @@ cask 'docker-desktop'
 vscode 'ms-kubernetes-tools.vscode-kubernetes-tools'
 
 # AI tools
+brew 'hf'
 brew 'llama.cpp'
 brew 'ollama'
 cask 'antigravity-cli'
