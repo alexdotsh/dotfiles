@@ -32,11 +32,12 @@ fi
 
 fpath+=("${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh/site-functions")
 
-autoload -U promptinit
+autoload -Uz compinit
+compinit
 
 promptinit
 
-zstyle :prompt:pure:path color cyan
+zstyle :prompt:pure:path color cyan ':completion:*' matcher-list 'm:{a-z}={A-Z}'
 
 prompt pure
 
