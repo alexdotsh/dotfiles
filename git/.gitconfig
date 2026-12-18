@@ -19,7 +19,6 @@
 	name = Alex Mirkhaydarov
 	email = 12385311+alexdotsh@users.noreply.github.com
 [core]
-	editor = vim
 	pager = less
 [push]
 	default = simple

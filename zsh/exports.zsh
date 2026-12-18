@@ -1,4 +1,5 @@
-export EDITOR="vim"
+export EDITOR="code --wait"
+export VISUAL="${EDITOR}"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export BAT_THEME="Solarized (dark)"
 
