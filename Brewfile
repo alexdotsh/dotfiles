@@ -1,7 +1,9 @@
 # Shell and terminal
 brew 'bash'
+brew 'pure'
 brew 'tmux'
 brew 'zsh'
+brew 'zsh-async'
 brew 'zsh-syntax-highlighting'
 cask 'font-fira-code'
 
@@ -23,6 +25,7 @@ brew 'ripgrep'
 brew 'yq'
 
 # Editors and formatting
+brew 'shellcheck'
 brew 'shfmt'
 brew 'vim'
 cask 'visual-studio-code'

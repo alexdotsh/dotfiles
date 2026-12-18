@@ -1,0 +1,15 @@
+# Resolve the real file behind ~/.zsh_private.
+dotfiles_zsh_dir=${${(%):-%x}:A:h}
+
+source "${dotfiles_zsh_dir}/exports.zsh"
+source "${dotfiles_zsh_dir}/history.zsh"
+source "${dotfiles_zsh_dir}/aliases.zsh"
+source "${dotfiles_zsh_dir}/prompt.zsh"
+unset dotfiles_zsh_dir
+
+set -o emacs
+setopt AUTO_PUSHD PUSHD_IGNORE_DUPS
+
+if [[ -n ${HOMEBREW_PREFIX:-} && -r "${HOMEBREW_PREFIX}/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]]; then
+	source "${HOMEBREW_PREFIX}/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+fi
