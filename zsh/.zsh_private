@@ -1,0 +1,60 @@
+# Resolve the real file behind ~/.zsh_private.
+dotfiles_zsh_dir=${${(%):-%x}:A:h}
+
+source "${dotfiles_zsh_dir}/exports.zsh"
+source "${dotfiles_zsh_dir}/aliases.zsh"
+
+bindkey -e
+
+HISTFILE="${HOME}/.zsh_history"
+HISTSIZE=120000
+SAVEHIST=100000
+setopt SHARE_HISTORY
+setopt HIST_IGNORE_ALL_DUPS
+setopt HIST_REDUCE_BLANKS
+setopt HIST_IGNORE_SPACE
+
+setopt AUTO_PUSHD
+setopt PUSHD_IGNORE_DUPS
+setopt AUTO_CD
+setopt COMPLETE_IN_WORD
+setopt ALWAYS_TO_END
+setopt INTERACTIVE_COMMENTS
+setopt CORRECT
+
+if command -v gdircolors >/dev/null && [[ -r "${dotfiles_zsh_dir}/dircolors.256dark" ]]; then
+	eval "$(gdircolors "${dotfiles_zsh_dir}/dircolors.256dark")"
+fi
+unset dotfiles_zsh_dir
+
+brew_share="${HOMEBREW_PREFIX:-/opt/homebrew}/share"
+fpath+=("${brew_share}/zsh/site-functions")
+
+autoload -Uz compinit promptinit
+compinit
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
+
+promptinit
+zstyle :prompt:pure:path color cyan
+prompt pure
+
+if command -v fzf >/dev/null; then
+	source <(fzf --zsh)
+fi
+
+if command -v zoxide >/dev/null; then
+	eval "$(zoxide init zsh)"
+fi
+
+if command -v direnv >/dev/null; then
+	eval "$(direnv hook zsh)"
+fi
+
+if [[ -r "${brew_share}/zsh-autosuggestions/zsh-autosuggestions.zsh" ]]; then
+	source "${brew_share}/zsh-autosuggestions/zsh-autosuggestions.zsh"
+fi
+
+if [[ -r "${brew_share}/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]]; then
+	source "${brew_share}/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+fi
+unset brew_share

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+vscode="${HOME}/Library/Application Support/Code/User"
+
+unlink "${HOME}/.gitconfig"
+unlink "${HOME}/.zsh_private"
+unlink "${vscode}/settings.json"
+unlink "${vscode}/keybindings.json"
+unlink "${HOME}/.config/vscode-sidebar.css"
+
+brew list --cask | xargs -r brew uninstall --cask
+
+exec /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/uninstall.sh || printf 'exit 1')"

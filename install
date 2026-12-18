@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+root="$(cd "$(dirname "${0}")" && pwd)"
+
+if [[ ! -x "${root}/scripts/bootstrap" ]]; then
+	root="${HOME}/workspace/projects/alexdotsh/code/.dotfiles"
+	if [[ ! -d "${root}" ]]; then
+		git clone --depth 1 https://github.com/alexdotsh/dotfiles.git "${root}"
+	fi
+fi
+
+cd "${root}"
+
+./scripts/bootstrap

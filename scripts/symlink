@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+root="$(cd "$(dirname "${0}")/.." && pwd)"
+vscode="${HOME}/Library/Application Support/Code/User"
+
+mkdir -p "${vscode}" "${HOME}/.config"
+
+ln -sfn "${root}/git/.gitconfig" "${HOME}/.gitconfig"
+ln -sfn "${root}/zsh/.zsh_private" "${HOME}/.zsh_private"
+ln -sfn "${root}/vscode/settings.json" "${vscode}/settings.json"
+ln -sfn "${root}/vscode/keybindings.json" "${vscode}/keybindings.json"
+ln -sfn "${root}/vscode/sidebar.css" "${HOME}/.config/vscode-sidebar.css"
+
+grep -qF '.zsh_private' "${HOME}/.zshrc" 2>/dev/null || printf '\n%s\n' '[[ -r "${HOME}/.zsh_private" ]] && source "${HOME}/.zsh_private"' >>"${HOME}/.zshrc"
