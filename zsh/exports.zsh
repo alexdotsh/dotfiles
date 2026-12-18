@@ -3,8 +3,12 @@ export VISUAL="${EDITOR}"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export BAT_THEME="Solarized (dark)"
 
+typeset -U PATH path FPATH fpath
 export GOPATH="${HOME}/go"
-export PATH="${PATH}:${GOPATH}/bin:${HOMEBREW_PREFIX}/share/google-cloud-sdk/bin"
+path+=(
+	"${GOPATH}/bin"
+	"${HOMEBREW_PREFIX:-/opt/homebrew}/share/google-cloud-sdk/bin"
+)
 
 export CODEX_HOME="${HOME}/AgentState/codex"
 export CLAUDE_CONFIG_DIR="${HOME}/AgentState/claude"

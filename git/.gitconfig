@@ -20,7 +20,12 @@
 	email = 12385311+alexdotsh@users.noreply.github.com
 [core]
 	pager = less
+[fetch]
+	prune = true
 [push]
 	default = simple
+	autoSetupRemote = true
+[rerere]
+	enabled = true
 [init]
 	defaultBranch = main

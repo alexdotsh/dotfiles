@@ -18,27 +18,43 @@ setopt AUTO_PUSHD
 setopt PUSHD_IGNORE_DUPS
 setopt AUTO_CD
 setopt COMPLETE_IN_WORD
-setopt ALWAYS_TO_END 
+setopt ALWAYS_TO_END
 setopt INTERACTIVE_COMMENTS
 setopt CORRECT
-
-if [[ -n ${HOMEBREW_PREFIX:-} && -r "${HOMEBREW_PREFIX}/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]]; then
-	source "${HOMEBREW_PREFIX}/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
-fi
 
 if command -v gdircolors >/dev/null && [[ -r "${dotfiles_zsh_dir}/dircolors.256dark" ]]; then
 	eval "$(gdircolors "${dotfiles_zsh_dir}/dircolors.256dark")"
 fi
+unset dotfiles_zsh_dir
 
-fpath+=("${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh/site-functions")
+brew_share="${HOMEBREW_PREFIX:-/opt/homebrew}/share"
+fpath+=("${brew_share}/zsh/site-functions")
 
-autoload -Uz compinit
+autoload -Uz compinit promptinit
 compinit
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
 
 promptinit
-
-zstyle :prompt:pure:path color cyan ':completion:*' matcher-list 'm:{a-z}={A-Z}'
-
+zstyle :prompt:pure:path color cyan
 prompt pure
 
-unset dotfiles_zsh_dir
+if command -v fzf >/dev/null; then
+	source <(fzf --zsh)
+fi
+
+if command -v zoxide >/dev/null; then
+	eval "$(zoxide init zsh)"
+fi
+
+if command -v direnv >/dev/null; then
+	eval "$(direnv hook zsh)"
+fi
+
+if [[ -r "${brew_share}/zsh-autosuggestions/zsh-autosuggestions.zsh" ]]; then
+	source "${brew_share}/zsh-autosuggestions/zsh-autosuggestions.zsh"
+fi
+
+if [[ -r "${brew_share}/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]]; then
+	source "${brew_share}/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+fi
+unset brew_share

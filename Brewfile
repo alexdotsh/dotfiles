@@ -4,20 +4,27 @@ brew 'pure'
 brew 'tmux'
 brew 'zsh'
 brew 'zsh-async'
+brew 'zsh-autosuggestions'
 brew 'zsh-syntax-highlighting'
 cask 'font-fira-code'
 
 # Command-line utilities
+brew 'btop'
 brew 'coreutils'
+brew 'direnv'
+brew 'dust'
 brew 'tlrc'
 brew 'tree'
 brew 'unar'
 brew 'watch'
+brew 'zoxide'
 
 # Search and text processing
 brew 'awk'
 brew 'bat'
+brew 'fd'
 brew 'findutils'
+brew 'fzf'
 brew 'gnu-sed'
 brew 'grep'
 brew 'jq'
@@ -43,6 +50,7 @@ brew 'gh'
 brew 'git'
 brew 'git-crypt'
 brew 'git-filter-repo'
+brew 'lazygit'
 
 # Networking and file transfers
 brew 'croc'
@@ -68,6 +76,7 @@ vscode 'hashicorp.terraform'
 
 # Containers and Kubernetes
 brew 'helm'
+brew 'k9s'
 brew 'kubecolor'
 brew 'kubectx'
 brew 'kubernetes-cli'
