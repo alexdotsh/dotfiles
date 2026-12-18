@@ -31,7 +31,10 @@ if command -v gdircolors >/dev/null && [[ -r "${dotfiles_zsh_dir}/dircolors.256d
 	eval "$(gdircolors "${dotfiles_zsh_dir}/dircolors.256dark")"
 fi
 
+fpath+=("${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh/site-functions")
+
 autoload -U promptinit
+
 promptinit
 
 zstyle :prompt:pure:path color cyan
