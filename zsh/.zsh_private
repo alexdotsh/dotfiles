@@ -3,7 +3,6 @@ dotfiles_zsh_dir=${${(%):-%x}:A:h}
 
 source "${dotfiles_zsh_dir}/exports.zsh"
 source "${dotfiles_zsh_dir}/aliases.zsh"
-unset dotfiles_zsh_dir
 
 bindkey -e
 
@@ -40,3 +39,5 @@ promptinit
 zstyle :prompt:pure:path color cyan
 
 prompt pure
+
+unset dotfiles_zsh_dir
