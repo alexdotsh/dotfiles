@@ -1,0 +1,7 @@
+# AI terminal tools
+brew 'hf'
+brew 'llama.cpp'
+brew 'ollama'
+cask 'antigravity-cli'
+cask 'claude-code'
+cask 'codex'

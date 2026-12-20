@@ -25,6 +25,7 @@ setopt CORRECT
 if command -v gdircolors >/dev/null && [[ -r "${dotfiles_zsh_dir}/dircolors.256dark" ]]; then
 	eval "$(gdircolors "${dotfiles_zsh_dir}/dircolors.256dark")"
 fi
+
 unset dotfiles_zsh_dir
 
 brew_share="${HOMEBREW_PREFIX:-/opt/homebrew}/share"
@@ -57,4 +58,5 @@ fi
 if [[ -r "${brew_share}/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]]; then
 	source "${brew_share}/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 fi
+
 unset brew_share

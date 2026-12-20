@@ -11,5 +11,18 @@ brew upgrade
 # Bundle install from Brewfile
 brew bundle --verbose --debug
 
+
+if [[ -f Brewfile.ait ]]; then
+	brew bundle --file=Brewfile.ait --verbose --debug
+fi
+
+if [[ -f Brewfile.work ]]; then
+	brew bundle --file=Brewfile.work --verbose --debug
+fi
+
+if [[ -f Brewfile.optional ]]; then
+	brew bundle --file=Brewfile.optional --verbose --debug
+fi
+
 # Cleanup outdated versions from Cellar
 brew cleanup

@@ -18,6 +18,23 @@ installer="$(mktemp)" &&
   rm "${installer}"
 ```
 
+## Optional Brewfile
+
+```
+# optional = ENV.fetch('HOMEBREW_OPTIONAL', '0')
+# Optional
+#  if optional
+#    cask 'numi'
+#  end
+
+# Brewfile.optional
+# Optional
+brew 'tmux'
+cask '1password'
+cask 'gcloud-cli'
+brew 'croc'
+```
+
 ## Uninstall
 
 Run `./uninstall` from the repository root. This deletes the five settings paths

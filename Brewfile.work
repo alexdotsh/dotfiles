@@ -1,0 +1,16 @@
+# Cloud and infrastructure
+brew 'tfenv'
+vscode 'hashicorp.terraform'
+
+# Containers and Kubernetes
+brew 'helm'
+brew 'k9s'
+brew 'kubecolor'
+brew 'kubectx'
+brew 'kubernetes-cli'
+brew 'stern'
+cask 'docker-desktop'
+vscode 'ms-kubernetes-tools.vscode-kubernetes-tools'
+
+# Password manager
+brew 'bitwarden-cli'
