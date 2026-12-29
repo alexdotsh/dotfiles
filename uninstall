@@ -4,7 +4,7 @@ set -euo pipefail
 
 vscode="${HOME}/Library/Application Support/Code/User"
 
-unlink "${HOME}/.gitconfig"
+unlink "${HOME}/.config/git/config"
 unlink "${HOME}/.zsh_private"
 unlink "${vscode}/settings.json"
 unlink "${vscode}/keybindings.json"
