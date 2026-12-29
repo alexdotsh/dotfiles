@@ -5,7 +5,12 @@ set -euo pipefail
 root="$(cd "$(dirname "${0}")/.." && pwd)"
 vscode="${HOME}/Library/Application Support/Code/User"
 
-mkdir -p "${vscode}" "${HOME}/.config/git"
+mkdir -p \
+	"${vscode}" \
+	"${HOME}/.config/git" \
+	"${HOME}/.cache/zsh" \
+	"${HOME}/.local/state/zsh" \
+	"${HOME}/.local/state/less"
 
 ln -sfn "${root}/git/config" "${HOME}/.config/git/config"
 ln -sfn "${root}/zsh/.zsh_private" "${HOME}/.zsh_private"
