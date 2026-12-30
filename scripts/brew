@@ -2,20 +2,23 @@
 
 set -euo pipefail
 
-# Update brew itself
-brew update
+root="$(cd "$(dirname "${0}")/.." && pwd)"
 
-# Upgrade formulas to the latest version
+cd "${root}/brew"
+
+# Update Homebrew
+brew update
 brew upgrade
 
-# Bundle install from Brewfile
+# Base packages
 brew bundle --verbose --debug
 
-for file in Brewfile.ait Brewfile.aig Brewfile.work Brewfile.optional; do
+# Additional packages
+for file in Brewfile.{ai-cli,ai-gui,work,optional}; do
 	if [[ -f "${file}" ]]; then
 		brew bundle --file="${file}" --verbose --debug
 	fi
 done
 
-# Cleanup outdated versions from Cellar
+# Cleanup
 brew cleanup

@@ -20,15 +20,11 @@ installer="$(mktemp)" &&
 
 ## Optional Brewfile
 
-```
-# optional = ENV.fetch('HOMEBREW_OPTIONAL', '0')
-# Optional
-#  if optional
-#    cask 'numi'
-#  end
+Create `brew/Brewfile.optional` for machine-specific packages.
+This file is automatically included during installation and excluded
+from version control.
 
-# Brewfile.optional
-# Optional
+```ruby
 brew 'tmux'
 cask '1password'
 cask 'gcloud-cli'

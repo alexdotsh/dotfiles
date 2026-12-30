@@ -1,5 +1,5 @@
 .DS_Store
 .idea
 *.code-workspace
-Brewfile.lock.json
-Brewfile.optional
+brew/Brewfile*.lock.json
+brew/Brewfile.optional
