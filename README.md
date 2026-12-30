@@ -2,7 +2,7 @@
 
 ## Install
 
-Run `./install` from the repository root. On a new Mac, run these steps first.
+Run `./scripts/install` from the repository root. On a new Mac, run these steps first.
 
 ```bash
 softwareupdate -i -a
@@ -13,7 +13,7 @@ Once the command line tools are installed, download and run the installer.
 
 ```bash
 installer="$(mktemp)" &&
-  curl -fsSL https://raw.githubusercontent.com/alexdotsh/dotfiles/main/install -o "${installer}" &&
+  curl -fsSL https://raw.githubusercontent.com/alexdotsh/dotfiles/main/scripts/install -o "${installer}" &&
   bash "${installer}" &&
   rm "${installer}"
 ```
@@ -33,5 +33,5 @@ brew 'croc'
 
 ## Uninstall
 
-Run `./uninstall` from the repository root. This deletes the five settings paths
+Run `./scripts/uninstall` from the repository root. This deletes the five settings paths
 (even regular files) and **removes all Homebrew casks and Homebrew itself**.

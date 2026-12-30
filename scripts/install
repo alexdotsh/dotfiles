@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-root="$(cd "$(dirname "${0}")" && pwd)"
+root="$(cd "$(dirname "${0}")/.." && pwd)"
 
 if [[ ! -x "${root}/scripts/bootstrap" ]]; then
 	root="${HOME}/workspace/projects/alexdotsh/code/.dotfiles"
