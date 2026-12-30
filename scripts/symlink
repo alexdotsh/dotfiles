@@ -10,7 +10,7 @@ mkdir -p \
 	"${HOME}/.config/git" \
 	"${HOME}/.cache/zsh" \
 	"${HOME}/.local/state"/{zsh,less} \
-	"${HOME}/.ai"/{agents,config,models/{gguf,safetensors}}
+	"${HOME}/.ai"/{agents,config,models}
 
 ln -sfn "${root}/git/config" "${HOME}/.config/git/config"
 ln -sfn "${root}/zsh/.zsh_private" "${HOME}/.zsh_private"

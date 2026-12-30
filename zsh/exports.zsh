@@ -20,6 +20,9 @@ path+=(
 	"${HOMEBREW_PREFIX:-/opt/homebrew}/share/google-cloud-sdk/bin"
 )
 
+# AI
+export AI_HOME="${HOME}/.ai"
+
 export CODEX_HOME="${HOME}/AgentState/codex"
 export CLAUDE_CONFIG_DIR="${HOME}/AgentState/claude"
 
