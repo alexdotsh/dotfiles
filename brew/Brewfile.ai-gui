@@ -1,5 +1,5 @@
 # AI graphical UI tools
 cask 'chatgpt'
-cask 'gemini'
+cask 'google-gemini'
 cask 'claude'
 cask 'lm-studio-bionic'
