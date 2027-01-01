@@ -31,12 +31,8 @@ brew 'ripgrep'
 brew 'yq'
 
 # Editors and formatting
-brew 'shellcheck'
-brew 'shfmt'
-brew 'vim'
 cask 'visual-studio-code'
 vscode 'be5invis.vscode-custom-css'
-vscode 'mkhl.shfmt'
 
 # Languages, libraries and build tools
 brew 'cmake'
@@ -64,7 +60,6 @@ brew 'wget'
 brew 'openssl'
 brew 'pass'
 brew 'pwgen'
-cask 'bitwarden'
 
 # Browser and calculator
 cask 'firefox@developer-edition', language: 'en-GB'
