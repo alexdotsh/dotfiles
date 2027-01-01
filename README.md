@@ -18,7 +18,10 @@ installer="$(mktemp)" &&
   rm "${installer}"
 ```
 
-## Optional Brewfile
+## Additional Brewfiles
+
+After installing `brew/Brewfile`, the script installs each `brew/Brewfile.*`
+in filename order, skipping `.lock.json` files.
 
 Create `brew/Brewfile.optional` for machine-specific packages.
 This file is automatically included during installation and excluded

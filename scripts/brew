@@ -14,8 +14,8 @@ brew upgrade
 brew bundle --verbose --debug
 
 # Additional packages
-for file in Brewfile.{ai-cli,ai-gui,work,optional}; do
-	if [[ -f "${file}" ]]; then
+for file in Brewfile.*; do
+	if [[ -f "${file}" && "${file}" != *.lock.json ]]; then
 		brew bundle --file="${file}" --verbose --debug
 	fi
 done
