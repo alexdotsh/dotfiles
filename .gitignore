@@ -2,4 +2,4 @@
 .idea
 *.code-workspace
 brew/Brewfile*.lock.json
-brew/Brewfile*
+brew/Brewfile.*
