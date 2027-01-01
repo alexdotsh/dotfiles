@@ -1,0 +1,41 @@
+# AI terminal tools
+brew 'hf'
+brew 'llama.cpp'
+brew 'ollama'
+brew 'pi-coding-agent'
+cask 'antigravity-cli'
+cask 'codex'
+
+# AI graphical UI tools
+cask 'chatgpt'
+cask 'google-gemini'
+cask 'lm-studio-bionic'
+
+# Cloud and infrastructure
+brew 'tfenv'
+vscode 'hashicorp.terraform'
+
+# Containers and Kubernetes
+brew 'helm'
+brew 'k9s'
+brew 'kubecolor'
+brew 'kubectx'
+brew 'kubernetes-cli'
+brew 'stern'
+brew 'colima'
+brew 'docker'
+brew 'docker-compose'
+brew 'docker-buildx'
+
+# Password manager
+brew 'bitwarden-cli'
+cask 'bitwarden'
+
+# Editors and formatting
+brew 'shellcheck'
+brew 'shfmt'
+brew 'vim'
+cask 'visual-studio-code'
+cask 'zed'
+vscode 'be5invis.vscode-custom-css'
+vscode 'mkhl.shfmt'
