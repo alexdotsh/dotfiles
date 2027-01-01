@@ -15,7 +15,3 @@ export LESSHISTFILE="${XDG_STATE_HOME}/less/history"
 
 typeset -U PATH path FPATH fpath
 export GOPATH="${HOME}/go"
-
-if [[ -r "${dotfiles_zsh_dir}/local.zsh" ]]; then
-	source "${dotfiles_zsh_dir}/local.zsh"
-fi

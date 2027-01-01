@@ -4,6 +4,10 @@ dotfiles_zsh_dir=${${(%):-%x}:A:h}
 source "${dotfiles_zsh_dir}/exports.zsh"
 source "${dotfiles_zsh_dir}/aliases.zsh"
 
+if [[ -r "${dotfiles_zsh_dir}/local.zsh" ]]; then
+	source "${dotfiles_zsh_dir}/local.zsh"
+fi
+
 bindkey -e
 
 HISTFILE="${XDG_STATE_HOME}/zsh/history"
