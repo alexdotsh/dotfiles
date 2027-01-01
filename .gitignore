@@ -4,3 +4,5 @@
 brew/Brewfile*.lock.json
 brew/Brewfile.*
 zsh/local.zsh
+git/local
+scripts/local

@@ -10,10 +10,13 @@ mkdir -p \
 	"${vscode}" \
 	"${HOME}/.config/git" \
 	"${HOME}/.cache/zsh" \
-	"${HOME}/.local/state"/{zsh,less} \
-	"${HOME}/.ai"/{agents,config,models}
+	"${HOME}/.local/state"/{zsh,less}
 
 ln -sfn "${root}/git/config" "${HOME}/.config/git/config"
+if [[ -f "${root}/git/local" ]]; then
+	ln -sfn "${root}/git/local" "${HOME}/.config/git/local"
+fi
+
 ln -sfn "${root}/zsh/.zsh_private" "${HOME}/.zsh_private"
 ln -sfn "${root}/vscode/settings.json" "${vscode}/settings.json"
 ln -sfn "${root}/vscode/keybindings.json" "${vscode}/keybindings.json"

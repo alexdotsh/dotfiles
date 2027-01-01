@@ -21,3 +21,7 @@ fi
 "${root}/scripts/brew"
 "${root}/scripts/symlink"
 "${root}/scripts/macos"
+
+if [[ -x "${root}/scripts/local" ]]; then
+	"${root}/scripts/local"
+fi

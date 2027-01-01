@@ -15,9 +15,8 @@
 	added = yellow
 	changed = green
 	untracked = cyan
-[user]
-	name = Alex Mirkhaydarov
-	email = 12385311+alexdotsh@users.noreply.github.com
+[include]
+	path = ~/.config/git/local
 [core]
 	pager = less
 [fetch]
