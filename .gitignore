@@ -3,3 +3,4 @@
 *.code-workspace
 brew/Brewfile*.lock.json
 brew/Brewfile.*
+zsh/local.zsh
